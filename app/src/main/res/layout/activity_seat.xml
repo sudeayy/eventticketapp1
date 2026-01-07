@@ -1,0 +1,45 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:text="Select Seats"
+        android:textSize="20sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <GridLayout
+        android:id="@+id/seatGrid"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="4"
+        android:rowCount="4"
+        android:alignmentMode="alignMargins"
+        android:useDefaultMargins="true">
+
+
+        <TextView
+            android:id="@+id/txtStage"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_columnSpan="4"
+            android:text="SAHNE"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:background="#FF5722"
+            android:textStyle="bold"/>
+
+
+    </GridLayout>
+
+
+
+    <Button
+        android:id="@+id/btnPay"
+        android:text="Go to Payment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>
